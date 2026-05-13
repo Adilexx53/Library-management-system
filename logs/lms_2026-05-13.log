@@ -1,0 +1,5 @@
+[2026-05-13 21:27:34] [INFO   ] [TICKET         ] Ticket submitted: Password Reset         | User: bryan@test.com       | Ticket ID: TKT0001
+[2026-05-13 21:32:57] [SUCCESS] [PASSWORD_RESET ] Password reset for member: MB002         | User: Librarian Admin      | 
+[2026-05-13 21:34:03] [SUCCESS] [TICKET         ] Ticket responded: TKT0001                | User: Librarian Admin      | Status: Resolved | Email: bryan@test.com
+[2026-05-13 21:40:54] [INFO   ] [RESERVATION    ] Book reserved: Java: The Complete Reference | User: Bryan mobii          | Reservation ID: RES0001
+[2026-05-13 21:41:22] [SUCCESS] [RESERVATION    ] Reservation Approved: RES0001            | User: Librarian Admin      | 
